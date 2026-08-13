@@ -6,7 +6,7 @@ import {
   Search, Mail, Building2, FileText
 } from "lucide-react";
 
-const ALLOWED_EMAILS = ["jack@kitescouting.com"];
+const ALLOWED_EMAILS = ["jack@kitescouting.com", "fletchalljack@gmail.com"];
 const OTP_SEND = "/api/otp/send-icvi-copy-admin";
 const OTP_VERIFY = "/api/otp/verify-icvi-copy-admin";
 const STORAGE_KEY = "icvi-copy-admin-auth";
